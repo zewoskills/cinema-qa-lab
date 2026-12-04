@@ -38,6 +38,13 @@
       const type = document.getElementById("ticket-type").value;
       const count = Number(document.getElementById("tickets-count").value);
       const receipt = document.getElementById("receipt");
+            if (!name.trim()) {
+        receipt.style.display = "block";
+        receipt.style.background = "#fee2e2";
+        receipt.style.color = "#991b1b";
+        receipt.textContent = "Ошибка: введите имя зрителя.";
+        return;
+      }
 
       // BUG 1: no check for empty viewer name
       // BUG 2: accepts 0 or negative ticket count
