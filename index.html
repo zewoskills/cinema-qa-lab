@@ -57,7 +57,7 @@
       // BUG 1: no check for empty viewer name
       // BUG 2: accepts 0 or negative ticket count
       // BUG 3: VIP price is calculated as 300 tg instead of 3000
-      const pricePerTicket = type === "vip" ? 300 : 1500;
+      const pricePerTicket = type === "vip" ? 3000 : 1500;
       const total = pricePerTicket * count;
 
       receipt.style.display = "block";
