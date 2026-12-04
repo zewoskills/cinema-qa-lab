@@ -46,6 +46,14 @@
         return;
       }
 
+            if (count <= 0) {
+        receipt.style.display = "block";
+        receipt.style.background = "#fee2e2";
+        receipt.style.color = "#991b1b";
+        receipt.textContent = "Ошибка: количество билетов должно быть больше 0.";
+        return;
+      }
+
       // BUG 1: no check for empty viewer name
       // BUG 2: accepts 0 or negative ticket count
       // BUG 3: VIP price is calculated as 300 tg instead of 3000
